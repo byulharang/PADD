@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.env
+outputs/
+external/
+checkpoints/
+*.pt
+*.pth
+*.mp4
+*.wav
+/results/**/*.csv
