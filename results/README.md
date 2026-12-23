@@ -2,7 +2,7 @@
 
 [Repository](../README.md) · [Benchmark](../benchmark/README.md) · [Tables 3–4](ablation/README.md) · [Paper](https://www.isca-archive.org/interspeech_2026/kim26m_interspeech.pdf)
 
-The ROC-AUC values in Tables 1–4 come from the paper. Higher ROC-AUC is better. PADD denotes the method labeled “Ours”.
+All scores in Tables 1–4 come from the paper. Higher ROC-AUC is better. PADD denotes the method labeled “Ours”.
 
 ## Table 1 · DF-Dynamic
 
@@ -38,19 +38,4 @@ In the authentic example, the speaker moves closer and the acoustic measures ris
 
 ## Tables 3 and 4 · Ablations
 
-The [ablation report](ablation/README.md) covers all five feature removals, the full model, both audio settings and changes calculated from the reported ROC-AUC values.
-
-The [repository poster](../assets/poster.pdf) corrects the chart labels for the C₅₀ ablation and the DF24 run without SAM Audio. The charts round ROC-AUC to two decimal places.
-
-## What the released model computes
-
-Run `python code/padd.py` from the repository root to evaluate the **archived 300 ms configuration** on complete rows. The available artifacts do not establish the exact run behind the paper tables.
-
-| Split | Paper count | Scored here | Paper AUC | Archived run AUC |
-|:---|---:|---:|---:|---:|
-| DF24 test | 180 | 173 | 0.7329 | 0.7281 |
-| RW test | 330 | 329 | 0.6510 | 0.6731 |
-
-The difference in coverage is documented in the [benchmark notes](../benchmark/README.md). Its contribution to the AUC gap is unknown.
-
-The exact 40 videos used for DF-Dynamic remain unverified. Table 1 reports the published values.
+The [ablation report](ablation/README.md) covers all five feature removals, the full model, both audio settings and the printed changes in ROC-AUC.

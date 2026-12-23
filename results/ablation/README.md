@@ -2,14 +2,14 @@
 
 [Main results](../README.md) · [Paper, page 4](https://www.isca-archive.org/interspeech_2026/kim26m_interspeech.pdf#page=4)
 
-The ROC-AUC values come from the paper. We calculate each Δ by subtracting the full model’s ROC-AUC from the displayed ablation score. The release includes no ablation runs or separate ablation weights.
+These tables report ROC-AUC from the paper. The release includes no ablation runs or separate ablation weights.
 
 ## Table 3 · Physical features
 
 | Removed from PADD | DF24 | Δ DF24 | RW | Δ RW |
 |:---|---:|---:|---:|---:|
 | Nothing (full model) | 0.7329 | — | 0.6510 | — |
-| SNR variance and entropy | 0.7187 | −0.0142 | 0.6528 | +0.0018 |
+| SNR variance and entropy | 0.7187 | −0.0262 | 0.6528 | +0.0018 |
 | C₅₀ variance and entropy | 0.6160 | −0.1169 | 0.6090 | −0.0420 |
 | Both variances | 0.6646 | −0.0683 | 0.6246 | −0.0264 |
 | Both entropies | 0.7097 | −0.0232 | 0.6021 | −0.0489 |

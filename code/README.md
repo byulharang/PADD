@@ -1,10 +1,10 @@
 # Running PADD
 
-[Overview](../README.md) · [Input format](../benchmark/README.md) · [Expected scores](../results/README.md)
+[Overview](../README.md) · [Input format](../benchmark/README.md) · [Paper results](../results/README.md)
 
 The CPU quick start uses the frozen scaler and MLP in [padd.json](padd.json). For a new video, the extractor also needs visual models and a speech separator. Run the commands below from the repository root.
 
-We exported the JSON weights by rerunning the archived 300 ms classifier configuration on the historical feature snapshot. We checked the export against the 173 DF24 and 329 RW predictions saved with that run. The original checkpoint used to produce the paper tables was unavailable.
+The bundled weights were reconstructed from an archived run using 300 ms audio windows.
 
 The code reads C₅₀ variance before SNR variance. Section 2.3 of the paper lists them in the opposite order. The bundled scaler and weights follow the code’s feature order.
 

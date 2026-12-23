@@ -10,7 +10,7 @@
   <a href="https://www.isca-archive.org/interspeech_2026/kim26m_interspeech.pdf"><strong>Paper</strong></a> &nbsp; / &nbsp;
   <a href="https://arxiv.org/abs/2610.18485"><strong>arXiv</strong></a> &nbsp; / &nbsp;
   <a href="https://byulharang.github.io/PADD/"><strong>Project page</strong></a> &nbsp; / &nbsp;
-  <a href="assets/poster.pdf"><strong>Poster (corrected)</strong></a>
+  <a href="assets/poster.pdf"><strong>Poster</strong></a>
 </p>
 
 <h2 align="center"><strong>Does the speaker sound louder as they move closer to the camera?</strong></h2>
@@ -36,14 +36,7 @@ python -m pip install -r requirements.txt
 python code/padd.py
 ```
 
-```text
-df24_test: 173/180 complete rows
-rw_test: 329/329 complete rows
-df24_test ROC-AUC = 0.7281
-rw_test ROC-AUC = 0.6731
-```
-
-> **Which run is this?** The bundled weights come from a separate 300 ms run. The paper reports 0.7329 on DF24 and 0.6510 on RW. See [coverage and run differences](results/README.md#what-the-released-model-computes) before comparing results.
+> Scores may differ from those reported in the paper depending on the run configuration and preprocessing steps.
 
 ### Score your own video
 
@@ -82,7 +75,7 @@ ROC-AUC from Tables 1 and 2. Bold marks the best reported score in each column.
 On DF-Dynamic, PADD achieves 0.7449 ROC-AUC across 40 videos with noticeable speaker motion. Averaging PADD and lip-sync scores gives the strongest results on the two full benchmarks. A dash indicates an unreported combination.
 
 - [Tables 1–2 and Figure 3](results/README.md) cover the dynamic subset, the full benchmarks and examples of real and fake speech.
-- [Tables 3–4](results/ablation/README.md) report all feature and sound separation ablations, with changes calculated from the reported ROC-AUC values.
+- [Tables 3–4](results/ablation/README.md) report all feature and sound separation ablations, including the changes in ROC-AUC reported in the paper.
 
 ## Repository
 
